@@ -3,6 +3,11 @@
 ### Project name
 **Sentinel** — MedGemma as an Interactive Clinical Reasoning Engine for Emergency Triage
 
+### Links
+- 🎥 **Video demo**: https://youtu.be/2PrztRWlChQ
+- 🌐 **Live app**: https://karpeles.shinyapps.io/sentinel/
+- 💻 **Source code**: https://github.com/iamkarp/MedGemma
+
 ---
 
 ### Your team
