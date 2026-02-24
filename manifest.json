@@ -1,0 +1,80 @@
+{
+  "version": 1,
+  "locale": "en_US.UTF-8",
+  "metadata": {
+    "appmode": "python-shiny",
+    "entrypoint": "app"
+  },
+  "python": {
+    "version": "3.11.0",
+    "package_manager": {
+      "name": "pip",
+      "version": "25.3",
+      "package_file": "requirements.txt"
+    }
+  },
+  "environment": {
+    "python": {
+      "requires": "~=3.11.0"
+    }
+  },
+  "files": {
+    "requirements.txt": {
+      "checksum": "ad692f1e4f45e2b1c771cad70a4aa6e0"
+    },
+    ".env": {
+      "checksum": "72e27f4f5532de45b2e3ab4a3563eee3"
+    },
+    ".python-version": {
+      "checksum": "c0479ff484dacd51dc5ba0461b16b9bf"
+    },
+    "app.py": {
+      "checksum": "ae5ace84509cf23023ca6501c45ae210"
+    },
+    "artifacts/deep_tree.pkl": {
+      "checksum": "98aac95929a5c717a0392f58d4a1a077"
+    },
+    "artifacts/feature_importance.png": {
+      "checksum": "522528a415ea618a61147a431fc0dc46"
+    },
+    "artifacts/label_encoders.pkl": {
+      "checksum": "869b5c2054b34f25cc6e3e606d36ce46"
+    },
+    "artifacts/lgbm_models.pkl": {
+      "checksum": "aad27f1383da6743451ccca31818ba0e"
+    },
+    "artifacts/metadata.pkl": {
+      "checksum": "fcd2a1dc50ae0e7b2a6b630db360f291"
+    },
+    "artifacts/shallow_tree.pkl": {
+      "checksum": "78ba85fbb7fb8e81ed2bd8e1830a4143"
+    },
+    "artifacts/train_medians.pkl": {
+      "checksum": "63d877ccc096b48440cb30935ed2e775"
+    },
+    "artifacts/tree_depth_vs_kappa.png": {
+      "checksum": "215ba67115fe80b6d78265dd68745df5"
+    },
+    "artifacts/triage_rules.txt": {
+      "checksum": "228fe1498e36bbb6cd2fcf17c4f6458e"
+    },
+    "artifacts/triage_rules_for_llm.txt": {
+      "checksum": "228fe1498e36bbb6cd2fcf17c4f6458e"
+    },
+    "demo_medgemma.py": {
+      "checksum": "7f936af9d34d6e724ca00c552543d7bc"
+    },
+    "feature_engineering.py": {
+      "checksum": "4e12826a4e4b220946e9db8f7dd5841e"
+    },
+    "readme.txt": {
+      "checksum": "b02b877af75541096e2541f4605d896c"
+    },
+    "train_models.py": {
+      "checksum": "374f1f9fe05da1dae0a5b96483bf7c46"
+    },
+    "writeup.md": {
+      "checksum": "7b7bd8ce3c3387c537d41c1cc0e3df44"
+    }
+  }
+}
